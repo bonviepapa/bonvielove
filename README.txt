@@ -1,3 +1,6 @@
-AUTO LAB 디자인 업데이트
-압축을 풀고 내부 HTML 10개와 auto-lab-banner.jpg, cars.json을 기존 GitHub 저장소 최상위에 업로드하세요. 기존 blog 폴더는 삭제하지 마세요.
-V6 데이터 및 계산 로직 유지. 실제 배포 및 브라우저 동작은 미검증.
+느린양반 | SLOW GENTLEMAN
+빠른 차를 좋아하는 느린양반
+
+자동차 구매·유지비 통합 계산기.
+기존 GitHub Pages 경로, 차량 데이터(cars.json), 계산 로직 및 기록 저장 키를 유지합니다.
+blog 및 assets 폴더의 기존 위젯 이미지와 경로도 유지합니다.
